@@ -5,5 +5,6 @@ void main() {
   String zakaz = '1500';
   int zakzaNum = int.parse(zakaz);
   double uvel = zakzaNum * 0.20;
-  print('Новая цена: ${uvel.toString()}');
+  double total = uvel + zakzaNum;
+  print('Новая цена: ${total.toString()}');
 }
